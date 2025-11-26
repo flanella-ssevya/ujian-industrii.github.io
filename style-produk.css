@@ -1,0 +1,52 @@
+body {
+    background-color: #fff6fb; /* pink pastel sangat lembut */
+    font-family: "Poppins", sans-serif;
+}
+
+.product-image {
+    width: 70%;
+    border-radius: 15px;
+    overflow: hidden;
+}
+
+h2, h4, h5 {
+    color: #d24e85;
+}
+
+.badge-soft-pink {
+    background-color: #ffd8e8;
+    color: #d24e85;
+}
+
+.btn-pink {
+    background-color: #f07cae;
+    color: white;
+    border-radius: 8px;
+    border: none;
+}
+
+.btn-pink:hover {
+    background-color: #d05c8f;
+    color: white;
+}
+
+.btn-outline-pink {
+    border: 2px solid #f07cae;
+    color: #f07cae;
+    border-radius: 8px;
+}
+
+.btn-outline-pink:hover {
+    background-color: #f07cae;
+    color: white;
+}
+
+.info-box {
+    border-left: 4px solid #f07cae;
+    padding-left: 15px;
+    margin-top: 20px;
+}
+
+ul li {
+    margin-bottom: 6px;
+}

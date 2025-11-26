@@ -1,0 +1,277 @@
+/* ==========================
+   NAVBAR STYLE
+========================== */
+nav.navbar {
+  background-color: #f7c4d6 !important; /* pink pastel */
+  position: sticky;
+  top: 0;
+  z-index: 999;
+}
+
+/* Toggle icon putih */
+.navbar-toggler {
+  border-color: white;
+}
+.navbar-toggler-icon {
+  background-image: url("data:image/svg+xml;charset=utf8,%3Csvg viewBox='0 0 30 30' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath stroke='white' stroke-width='2' d='M4 7h22M4 15h22M4 23h22'/%3E%3C/svg%3E");
+}
+
+/* Hover menu */
+.nav-link:hover {
+  color: #ffe6ef !important;
+}
+
+/* Active menu */
+.nav-link.active {
+  font-weight: bold;
+  text-decoration: underline;
+  color: #fff1f6 !important;
+}
+
+/* Smooth Scroll */
+html {
+  scroll-behavior: smooth;
+}
+
+/* ==========================
+   HERO SECTION
+========================== */
+.hero {
+  height: 100vh;
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+}
+
+/* TEXT BOX GLASS EFFECT */
+.hero-text {
+  background: rgba(255, 255, 255, 0.25);
+  padding: 40px;
+  border-radius: 20px;
+  text-align: center;
+  color: white;
+  backdrop-filter: blur(6px);
+  -webkit-backdrop-filter: blur(6px);
+  max-width: 500px;
+}
+
+/* HERO BUTTON */
+.hero-text .btn {
+  display: inline-block;
+  padding: 10px 22px;
+  background-color: #ff7bbd;
+  color: white;
+  border-radius: 25px;
+  text-decoration: none;
+  font-weight: 600;
+  margin-top: 15px;
+  transition: 0.3s;
+}
+
+.hero-text .btn:hover {
+  background-color: #ff5ca8;
+}
+
+/* TEXT SHADOW */
+.hero-text h1,
+.hero-text p,
+.hero-text a {
+  text-shadow: 0 2px 5px rgba(0, 0, 0, 0.35);
+}
+
+/* ===========================
+   BAGIAN PRODUK
+=========================== */
+
+.produk-section {
+  background-color: #fde7f0; /* sama dengan testimoni */
+  padding: 60px 0;
+}
+
+.produk-title {
+  color: #d6729d;
+  font-weight: 700;
+}
+
+.card-produk {
+  background-color: #fbdde7;
+  border-radius: 20px;
+  padding: 20px;
+  text-align: center;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+  transition: 0.3s;
+}
+
+.card-produk:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.12);
+}
+
+.card-produk img {
+  width: 100%;
+  height: 220px;
+  object-fit: cover;
+  border-radius: 18px;
+}
+
+.card-produk h4 {
+  color: #d6729d;
+  margin-top: 15px;
+  font-weight: 600;
+}
+
+.card-produk p {
+  color: #7a4a5b;
+  font-size: 15px;
+}
+
+.btn-produk {
+  background-color: #d6729d;
+  color: white;
+  padding: 8px 25px;
+  border-radius: 25px;
+  font-weight: 600;
+  transition: 0.3s;
+  border: none;
+}
+
+.btn-produk:hover {
+  background-color: #b85682;
+}
+
+
+/* ===========================
+   BAGIAN TESTIMONI
+=========================== */
+
+.testimoni-section {
+  background-color: #fde7f0;
+}
+
+.testimoni-title {
+  color: #d6729d;
+}
+
+.testimoni-card {
+  background-color: #fbdde7;
+  border-radius: 20px;
+  padding: 20px;
+}
+
+.testimoni-img {
+  width: 90px;
+  height: 90px;
+  object-fit: cover;
+  border: 3px solid #d6729d;
+}
+
+.testimoni-text {
+  color: #7a4a5b;
+  font-size: 15px;
+  margin-top: 10px;
+  line-height: 1.5;
+}
+
+/* ===========================
+   BAGIAN TENTANG KAMI
+=========================== */
+
+.tentang-section {
+  background-color: #fbe3ec;
+}
+
+.title-tentang {
+  color: #d6729d;
+}
+
+.sub-title {
+  color: #c85b8f;
+}
+
+.tentang-text {
+  color: #7a4a5b;
+  font-size: 16px;
+  line-height: 1.6;
+}
+
+.tentang-img {
+  border-radius: 10px;
+  max-width: 80%;   /* atau 70%, 60% sesuai kebutuhan */
+  display: block;
+  margin: 0 auto;   /* supaya tetap rapi di tengah */
+}
+
+.btn-tentang {
+  background-color: #d6729d;
+  color: white;
+  padding: 10px 20px;
+  border-radius: 20px;
+  transition: 0.3s;
+}
+
+.btn-tentang:hover {
+  background-color: #b85682;
+  color: white;
+}
+
+/* ===========================
+   BAGIAN KONTAK
+=========================== */
+
+.kontak-section {
+  background-color: #fce5ef;
+}
+
+.kontak-title {
+  color: #d6729d;
+}
+
+.kontak-card {
+  background-color: #fbdde7;
+  border-radius: 20px;
+}
+
+.kontak-btn {
+  background-color: #d6729d;
+  color: white;
+  padding: 10px 0;
+  border-radius: 25px;
+  font-weight: bold;
+  transition: 0.3s;
+}
+
+.kontak-btn:hover {
+  background-color: #b85682;
+  color: white;
+}
+
+/* ========================
+   SIMPLE FOOTER
+======================== */
+
+.footer-simple {
+  background-color: #f8d6e3;
+  border-top: 1px solid #e9bccc;
+  border-top-left-radius: 15px;
+  border-top-right-radius: 15px;
+}
+
+.footer-brand {
+  color: #d46b98;
+  font-weight: bold;
+  margin-bottom: 5px;
+}
+
+.footer-text {
+  color: #7a4a5b;
+  font-size: 14px;
+}
+
+.footer-copy {
+  color: #b46a89;
+  font-size: 13px;
+}
